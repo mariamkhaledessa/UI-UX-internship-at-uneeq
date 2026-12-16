@@ -1,20 +1,21 @@
-Can you find your last certificate in under 10 seconds? Most people I asked couldn't. 👀
+C# Task 3: Stackd – Final Design & Prototype
 
-In my survey of 50 students and graduates, 64% couldn't find a certificate when they urgently needed it
-And that’s the problem Stackd solves. 
+Stackd is an app that keeps students' and graduates' achievements
+(certificates, internships, courses and projects) in one place,
+so they can find them fast when they apply.
 
+**The problem:** in my survey of 50 students and graduates, 64% couldn't
+find a certificate when they urgently needed it.
 
-Stackd is my final task as a UI/UX intern at Uneeq Interns
-It's an app that keeps all your achievements in one place (certificates, internships, courses and projects), so you can find them fast when you apply.
+## What I did
+1. Surveyed 50 students and graduates, and compared my findings with a larger study
+2. Built personas, the information architecture, user flow and wireframes
+3. Created the Stackd design system
+4. Designed the final mobile and desktop screens
+5. Built an interactive prototype
 
-What I did:
-1-Surveyed 50 students and graduates, and compared my findings with a larger study
-2-Built personas, the information architecture, user flow and wireframes
-3-Created a design system 
-4-Designed the final mobile and desktop screens and an interactive prototype
-
-My biggest lesson: 
-understand the problem first, and design to help, not just to impress 🤷🏻‍♀️
+## Biggest lesson
+Understand the problem first, and design to help, not just to impress.
 
 🎥 Walkthrough video: 
 [https://lnkd.in/eeSmmDfX]
